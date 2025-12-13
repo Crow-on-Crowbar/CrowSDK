@@ -1,0 +1,13 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+
+    <LangVersion>7.3</LangVersion>
+    <Nullable>disable</Nullable>
+
+    <AssemblyName>CrowSDK</AssemblyName>
+    <RootNamespace>CrowSDK</RootNamespace>
+  </PropertyGroup>
+
+</Project>

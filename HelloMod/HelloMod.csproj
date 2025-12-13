@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net9.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>enable</Nullable>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <ProjectReference Include="..\CrowSDK\CrowSDK.csproj" />
+    </ItemGroup>
+<Target Name="CopyHelloModToLauncherMods" AfterTargets="Build">
+  <PropertyGroup>
+    <LauncherModsDir>..\CrowCore\CrowLauncher\bin\Debug\net9.0\Mods</LauncherModsDir>
+  </PropertyGroup>
+
+  <MakeDir Directories="$(LauncherModsDir)" />
+  <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(LauncherModsDir)" />
+</Target>
+
+</Project>
